@@ -6341,3 +6341,637 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.03-16.57.14:791][896]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.03-16.57.14:791][896]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.03-16.57.14:837][896]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-16.57.49:945][ 80]LogUObjectHash: Compacting FUObjectHashTables data took   0.34ms
+[2026.12.03-16.57.49:948][ 80]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPerson/Lvl_ThirdPerson' took 0.028
+[2026.12.03-16.57.49:949][ 80]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/_GENERATED/allis/Cone_1B4FAE5B] ([1] browsable assets)...
+[2026.12.03-16.57.50:066][ 80]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/ThirdPerson/_GENERATED/allis/Cone_1B4FAE5B.Cone_1B4FAE5B]
+[2026.12.03-16.57.50:066][ 80]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/_GENERATED/allis/Cone_1B4FAE5B]
+[2026.12.03-16.57.50:073][ 80]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ThirdPerson/_GENERATED/allis/Cone_1B4FAE5B_Auto4
+[2026.12.03-16.57.50:073][ 80]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/Cone_1B4FAE5B_Auto40888C40044BB5C2263497A8B3983D76E.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/Autosaves/Game/ThirdPerson/_GENERATED/allis/Cone_1B4FAE5B_Auto4.uasset'
+[2026.12.03-16.57.50:075][ 80]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/_GENERATED/allis/Fire] ([1] browsable assets)...
+[2026.12.03-16.57.50:094][ 80]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/ThirdPerson/_GENERATED/allis/Fire.Fire]
+[2026.12.03-16.57.50:094][ 80]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/_GENERATED/allis/Fire]
+[2026.12.03-16.57.50:101][ 80]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ThirdPerson/_GENERATED/allis/Fire_Auto4
+[2026.12.03-16.57.50:101][ 80]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/Fire_Auto4674D1691467337CFCC4133AD19979440.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/Autosaves/Game/ThirdPerson/_GENERATED/allis/Fire_Auto4.uasset'
+[2026.12.03-16.57.50:101][ 80]LogFileHelpers: Auto-saving content packages took 0.154
+[2026.12.03-16.58.48:806][309]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-16.58.48:861][309]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.03-16.58.48:883][309]LogUObjectHash: Compacting FUObjectHashTables data took   0.25ms
+[2026.12.03-16.58.48:907][309]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.03-16.58.48:907][309]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1
+[2026.12.03-16.58.48:913][309]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1
+[2026.12.03-16.58.48:913][309]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/C3LMQUX5TIO8YVL7GBW6N1055F6A594B3C43891ADC3889287C65F9.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1.uasset'
+[2026.12.03-16.58.48:915][309]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/2D/2HNJH9I9IGFZCJWE9ASI6W
+[2026.12.03-16.58.48:921][309]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/2D/2HNJH9I9IGFZCJWE9ASI6W
+[2026.12.03-16.58.48:921][309]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/2HNJH9I9IGFZCJWE9ASI6WEFE4E7D74FAE23689F9F5FBCD48E01C9.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/2D/2HNJH9I9IGFZCJWE9ASI6W.uasset'
+[2026.12.03-16.58.48:935][309]LogFileHelpers: InternalPromptForCheckoutAndSave took 129.195 ms (total: 3.75 sec)
+[2026.12.03-16.58.48:962][309]LogContentValidation: Enabled validators:
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-16.58.48:962][309]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-16.58.48:962][309]LogContentValidation: Display: Starting to validate 1 assets (2 associated objects such as actors)
+[2026.12.03-16.58.48:962][309]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-16.58.48:962][309]AssetCheck: /Game/ThirdPerson/Lvl_ThirdPerson Validating asset
+[2026.12.03-16.58.48:962][309]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-16.58.48:962][309]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.02.53:732][980]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4701.602051
+[2026.12.03-17.02.53:882][989]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.02.53:882][989]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4701.738770, Update Interval: 305.262604
+[2026.12.03-17.08.58:927][874]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5066.793945
+[2026.12.03-17.08.59:091][884]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.08.59:091][884]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5066.943359, Update Interval: 339.183929
+[2026.12.03-17.15.09:864][114]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5437.741699
+[2026.12.03-17.15.10:012][123]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.15.10:012][123]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5437.874512, Update Interval: 304.903717
+[2026.12.03-17.20.48:769][508]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5776.618164
+[2026.12.03-17.20.48:919][517]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.20.48:919][517]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5776.752441, Update Interval: 303.349091
+[2026.12.03-17.21.12:453][864]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.21.12:511][864]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2026.12.03-17.21.12:537][864]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.03-17.21.12:561][864]LogUObjectHash: Compacting FUObjectHashTables data took   0.27ms
+[2026.12.03-17.21.12:562][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/38/UXEADRDKUMC11NEE6V5HXY
+[2026.12.03-17.21.12:581][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/38/UXEADRDKUMC11NEE6V5HXY
+[2026.12.03-17.21.12:581][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/UXEADRDKUMC11NEE6V5HXYBC8355E54D78C25BC919B8A9DD7AFCAF.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/9/38/UXEADRDKUMC11NEE6V5HXY.uasset'
+[2026.12.03-17.21.12:582][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/YW/I6KQ8S8K0OJVC1TYP2RDU4
+[2026.12.03-17.21.12:588][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/YW/I6KQ8S8K0OJVC1TYP2RDU4
+[2026.12.03-17.21.12:588][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/I6KQ8S8K0OJVC1TYP2RDU4A8A5D6B143211BC186608E80B5B12B22.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/YW/I6KQ8S8K0OJVC1TYP2RDU4.uasset'
+[2026.12.03-17.21.12:589][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/9G/WQ81FTJM2UIXP0Y8FZV9NK
+[2026.12.03-17.21.12:596][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/9G/WQ81FTJM2UIXP0Y8FZV9NK
+[2026.12.03-17.21.12:596][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/WQ81FTJM2UIXP0Y8FZV9NK8626B9C3461C3D38D032219203E58FA0.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/9G/WQ81FTJM2UIXP0Y8FZV9NK.uasset'
+[2026.12.03-17.21.12:597][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/4P/S9YCQZL03JQ9QZXWP6JLFD
+[2026.12.03-17.21.12:603][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/4P/S9YCQZL03JQ9QZXWP6JLFD
+[2026.12.03-17.21.12:603][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/S9YCQZL03JQ9QZXWP6JLFDEE52D4A641777FB4A78F8A87171664AB.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/4P/S9YCQZL03JQ9QZXWP6JLFD.uasset'
+[2026.12.03-17.21.12:604][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/XS/51PDW3I6XHHMZ6IDKQ8WXH
+[2026.12.03-17.21.12:611][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/XS/51PDW3I6XHHMZ6IDKQ8WXH
+[2026.12.03-17.21.12:611][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/51PDW3I6XHHMZ6IDKQ8WXHC7091EE741326D9E424481B656D56717.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/XS/51PDW3I6XHHMZ6IDKQ8WXH.uasset'
+[2026.12.03-17.21.12:612][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/ED/CCNRZ4NDFUKGB35K02ZQ58
+[2026.12.03-17.21.12:619][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/ED/CCNRZ4NDFUKGB35K02ZQ58
+[2026.12.03-17.21.12:619][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/CCNRZ4NDFUKGB35K02ZQ5825F6FA4348942682202ED79548C0811F.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/2/ED/CCNRZ4NDFUKGB35K02ZQ58.uasset'
+[2026.12.03-17.21.12:620][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/0G/B01W0L7Q0X7QA78OLVSNYC
+[2026.12.03-17.21.12:626][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/0G/B01W0L7Q0X7QA78OLVSNYC
+[2026.12.03-17.21.12:626][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/B01W0L7Q0X7QA78OLVSNYC18E2C05F4CDB331BB53114AFFD76BDDE.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/0G/B01W0L7Q0X7QA78OLVSNYC.uasset'
+[2026.12.03-17.21.12:627][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/P8/3ZCFKXFPP6OFT6VNDZ3VFL
+[2026.12.03-17.21.12:633][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/P8/3ZCFKXFPP6OFT6VNDZ3VFL
+[2026.12.03-17.21.12:633][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/3ZCFKXFPP6OFT6VNDZ3VFLC919EE224D0485E52F5FB6B6C3C4BC93.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/P8/3ZCFKXFPP6OFT6VNDZ3VFL.uasset'
+[2026.12.03-17.21.12:634][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/2N/UBXVNUHCVR3M5H9A1AYK6U
+[2026.12.03-17.21.12:640][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/2N/UBXVNUHCVR3M5H9A1AYK6U
+[2026.12.03-17.21.12:640][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/UBXVNUHCVR3M5H9A1AYK6U2D0A273F45AC804787FACA9F60DAF19B.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/C/2N/UBXVNUHCVR3M5H9A1AYK6U.uasset'
+[2026.12.03-17.21.12:642][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/O9/ICOUDOAFN3I5AQTA3KL8YC
+[2026.12.03-17.21.12:648][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/O9/ICOUDOAFN3I5AQTA3KL8YC
+[2026.12.03-17.21.12:648][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/ICOUDOAFN3I5AQTA3KL8YC4B6ADAD74EF28AEEF51348B390EC9D61.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/O9/ICOUDOAFN3I5AQTA3KL8YC.uasset'
+[2026.12.03-17.21.12:650][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/X2/KPD2IU6BWEI7J0MZYPLXZV
+[2026.12.03-17.21.12:655][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/X2/KPD2IU6BWEI7J0MZYPLXZV
+[2026.12.03-17.21.12:655][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/KPD2IU6BWEI7J0MZYPLXZVCAABE7184BF7919DB4FD1B8F41D076AF.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/X2/KPD2IU6BWEI7J0MZYPLXZV.uasset'
+[2026.12.03-17.21.12:656][864]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/9J/0FSCU8HVKWEYRVU3E8D5GD
+[2026.12.03-17.21.12:663][864]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/9J/0FSCU8HVKWEYRVU3E8D5GD
+[2026.12.03-17.21.12:663][864]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/0FSCU8HVKWEYRVU3E8D5GD458AB9AB482060D1A3F7BABA147FC144.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/9J/0FSCU8HVKWEYRVU3E8D5GD.uasset'
+[2026.12.03-17.21.12:673][864]LogFileHelpers: InternalPromptForCheckoutAndSave took 220.526 ms (total: 3.97 sec)
+[2026.12.03-17.21.12:704][864]LogContentValidation: Enabled validators:
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.21.12:704][864]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.21.12:704][864]LogContentValidation: Display: Starting to validate 1 assets (12 associated objects such as actors)
+[2026.12.03-17.21.12:704][864]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.21.12:704][864]AssetCheck: /Game/ThirdPerson/Lvl_ThirdPerson Validating asset
+[2026.12.03-17.21.12:704][864]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.21.12:704][864]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.21.12:750][864]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-17.21.32:631][979]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-17.21.32:639][979]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.21.32:639][979]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.03-17.21.32:641][979]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 1.298 ms (total: 24.998 ms)
+[2026.12.03-17.21.32:641][979]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.21.32:641][979]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.21.32:641][979]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.21.32:657][979]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.21.32:659][979]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.500 ms (total: 15.730 ms)
+[2026.12.03-17.21.32:660][979]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019194s)
+[2026.12.03-17.21.32:660][979]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.019233s)
+[2026.12.03-17.21.32:685][979]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.03-17.21.32:688][979]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.03-17.21.32:690][979]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.21.32:690][979]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.21.32:690][979]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.21.32:690][979]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.21.32:692][979]LogWorldPartition: Display: WorldPartition initialize took 2.909 ms (total: 1.13 sec)
+[2026.12.03-17.21.32:692][979]LogPlayLevel: PIE: World Init took: (0.005088s)
+[2026.12.03-17.21.32:694][979]LogAudio: Display: Creating Audio Device:                 Id: 23, Scope: Unique, Realtime: True
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.21.32:694][979]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.21.32:694][979]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.21.32:694][979]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.21.32:694][979]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.21.32:694][979]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.21.32:694][979]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.21.32:709][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:710][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:714][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:715][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:719][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:720][979]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.21.32:725][979]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.21.32:725][979]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.21.32:725][979]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.21.32:726][979]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.21.32:735][979]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.21.32:735][979]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.21.32:735][979]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.21.32:735][979]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Realtek(R) Audio Codec with THX Spatial Audio)
+[2026.12.03-17.21.32:736][979]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.21.32:736][979]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.21.32:736][979]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.21.32:737][979]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=23
+[2026.12.03-17.21.32:739][979]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=23
+[2026.12.03-17.21.32:742][979]LogInit: FAudioDevice initialized with ID 23.
+[2026.12.03-17.21.32:742][979]LogAudio: Display: Audio Device (ID: 23) registered with world 'Lvl_ThirdPerson'.
+[2026.12.03-17.21.32:742][979]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.03-17.21.32:742][979]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.21.32:746][979]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.03-17.21.32:751][979]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 60) at 2026.12.03-09.21.32
+[2026.12.03-17.21.32:752][979]LogWorld: Bringing up level for play took: 0.004711
+[2026.12.03-17.21.32:754][979]LogOnline: OSS: Created online subsystem instance for: :Context_40
+[2026.12.03-17.21.32:755][979]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.21.32:757][979]PIE: Server logged in
+[2026.12.03-17.21.32:760][979]PIE: Play in editor total start time 0.121 seconds.
+[2026.12.03-17.21.32:802][979]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.21.38:502][318]LogRenderer: Warning: [VSM] Non-Nanite Marking Job Queue overflow. Performance may be affected. This occurs when many non-nanite meshes cover a large area of the shadow map.
+[2026.12.03-17.21.53:386][209]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.21.53:386][209]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.21.53:386][209]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.21.53:388][209]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.21.53:388][209]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.03-17.21.53:391][209]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.21.53:393][209]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.21.53:422][209]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.21.53:422][209]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 23
+[2026.12.03-17.21.53:423][209]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=23, StreamState=4
+[2026.12.03-17.21.53:430][209]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.21.53:438][209]LogUObjectHash: Compacting FUObjectHashTables data took   0.53ms
+[2026.12.03-17.21.53:506][210]LogPlayLevel: Display: Destroying online subsystem :Context_40
+[2026.12.03-17.22.12:221][317]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.22.12:277][317]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.03-17.22.12:301][317]LogUObjectHash: Compacting FUObjectHashTables data took   0.33ms
+[2026.12.03-17.22.12:327][317]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.03-17.22.12:328][317]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/DY/W46N22MAXF18VBH1675WGK
+[2026.12.03-17.22.12:337][317]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/DY/W46N22MAXF18VBH1675WGK
+[2026.12.03-17.22.12:338][317]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/W46N22MAXF18VBH1675WGK8B8C902A44B98CA9BDA9E0A74375B85B.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/DY/W46N22MAXF18VBH1675WGK.uasset'
+[2026.12.03-17.22.12:351][317]LogFileHelpers: InternalPromptForCheckoutAndSave took 130.479 ms (total: 4.10 sec)
+[2026.12.03-17.22.12:380][317]LogContentValidation: Enabled validators:
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.22.12:380][317]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.22.12:380][317]LogContentValidation: Display: Starting to validate 1 assets (1 associated objects such as actors)
+[2026.12.03-17.22.12:380][317]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.22.12:381][317]AssetCheck: /Game/ThirdPerson/Lvl_ThirdPerson Validating asset
+[2026.12.03-17.22.12:381][317]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.22.12:381][317]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.22.12:877][346]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.22.12:938][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.34ms
+[2026.12.03-17.22.12:964][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.12.03-17.22.12:990][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.12.03-17.22.13:003][346]LogFileHelpers: InternalPromptForCheckoutAndSave took 125.046 ms (total: 4.22 sec)
+[2026.12.03-17.23.12:236][855]LogStreaming: Display: FlushAsyncLoading(513): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-17.23.23:947][525]LogStreaming: Display: FlushAsyncLoading(514): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-17.23.24:041][526]LogSkinnedAsset: Display: Waiting for skinned assets to be ready 0/1 (SKM_Manny_Simple) ...
+[2026.12.03-17.23.27:005][688]LogActorFactory: Actor Factory spawned PhysicsAsset /Game/Characters/Mannequins/Rigs/PA_Mannequin.PA_Mannequin as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_0
+[2026.12.03-17.23.27:019][688]LogActorFactory: Actor Factory spawned PhysicsAsset /Game/Characters/Mannequins/Rigs/PA_Mannequin.PA_Mannequin as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_0
+[2026.12.03-17.23.27:458][709]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2026.12.03-17.23.27:463][709]LogEditorActor: Deleted 0 Actors (0.048 secs)
+[2026.12.03-17.23.27:473][709]LogActorFactory: Actor Factory spawned PhysicsAsset /Game/Characters/Mannequins/Rigs/PA_Mannequin.PA_Mannequin as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_UAID_DC46284D2F50BA1A03_1307119332
+[2026.12.03-17.23.27:474][709]LogActorFactory: Actor Factory spawned PhysicsAsset /Game/Characters/Mannequins/Rigs/PA_Mannequin.PA_Mannequin as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_UAID_DC46284D2F50BA1A03_1307119332
+[2026.12.03-17.23.29:380][813]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-17.23.29:387][813]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.23.29:387][813]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.03-17.23.29:388][813]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 1.209 ms (total: 26.208 ms)
+[2026.12.03-17.23.29:388][813]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.23.29:388][813]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.23.29:388][813]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.29:405][813]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.23.29:408][813]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.434 ms (total: 18.164 ms)
+[2026.12.03-17.23.29:408][813]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018129s)
+[2026.12.03-17.23.29:408][813]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.018169s)
+[2026.12.03-17.23.29:431][813]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.03-17.23.29:433][813]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.03-17.23.29:435][813]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.23.29:435][813]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.23.29:435][813]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.23.29:435][813]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.23.29:438][813]LogWorldPartition: Display: WorldPartition initialize took 2.733 ms (total: 1.13 sec)
+[2026.12.03-17.23.29:438][813]LogPlayLevel: PIE: World Init took: (0.004822s)
+[2026.12.03-17.23.29:438][813]LogAudio: Display: Creating Audio Device:                 Id: 24, Scope: Unique, Realtime: True
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.23.29:438][813]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.23.29:438][813]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.23.29:438][813]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.23.29:438][813]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.23.29:438][813]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.23.29:438][813]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.23.29:452][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:453][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:456][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:457][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:460][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:461][813]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.29:467][813]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.23.29:467][813]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.23.29:467][813]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.23.29:468][813]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.23.29:475][813]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.23.29:475][813]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.23.29:475][813]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.23.29:475][813]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Realtek(R) Audio Codec with THX Spatial Audio)
+[2026.12.03-17.23.29:476][813]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.23.29:476][813]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.23.29:476][813]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.23.29:476][813]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=24
+[2026.12.03-17.23.29:478][813]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=24
+[2026.12.03-17.23.29:481][813]LogInit: FAudioDevice initialized with ID 24.
+[2026.12.03-17.23.29:481][813]LogAudio: Display: Audio Device (ID: 24) registered with world 'Lvl_ThirdPerson'.
+[2026.12.03-17.23.29:481][813]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.03-17.23.29:481][813]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.29:485][813]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.03-17.23.29:490][813]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 60) at 2026.12.03-09.23.29
+[2026.12.03-17.23.29:490][813]LogWorld: Bringing up level for play took: 0.005502
+[2026.12.03-17.23.29:493][813]LogOnline: OSS: Created online subsystem instance for: :Context_45
+[2026.12.03-17.23.29:493][813]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.23.29:497][813]PIE: Server logged in
+[2026.12.03-17.23.29:499][813]PIE: Play in editor total start time 0.111 seconds.
+[2026.12.03-17.23.29:551][813]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.23.31:945][952]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.31:945][952]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.31:946][952]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.23.31:947][952]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.31:948][952]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.03-17.23.31:951][952]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.23.31:953][952]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.31:982][952]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.31:982][952]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 24
+[2026.12.03-17.23.31:982][952]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=24, StreamState=4
+[2026.12.03-17.23.31:991][952]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.23.31:997][952]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.12.03-17.23.32:076][953]LogPlayLevel: Display: Destroying online subsystem :Context_45
+[2026.12.03-17.23.35:510][144]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.23.35:510][144]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.03-17.23.35:512][144]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 1.180 ms (total: 27.388 ms)
+[2026.12.03-17.23.35:512][144]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.23.35:512][144]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.23.35:512][144]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.35:528][144]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.23.35:530][144]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.451 ms (total: 20.616 ms)
+[2026.12.03-17.23.35:530][144]LogPlayLevel: PIE: StaticDuplicateObject took: (0.017991s)
+[2026.12.03-17.23.35:530][144]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.018031s)
+[2026.12.03-17.23.35:551][144]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.03-17.23.35:552][144]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.03-17.23.35:555][144]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.23.35:555][144]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.23.35:555][144]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.23.35:555][144]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.23.35:558][144]LogWorldPartition: Display: WorldPartition initialize took 2.873 ms (total: 1.14 sec)
+[2026.12.03-17.23.35:558][144]LogPlayLevel: PIE: World Init took: (0.004852s)
+[2026.12.03-17.23.35:558][144]LogAudio: Display: Creating Audio Device:                 Id: 25, Scope: Unique, Realtime: True
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.23.35:558][144]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.23.35:558][144]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.23.35:558][144]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.23.35:558][144]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.23.35:558][144]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.23.35:558][144]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.23.35:573][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:574][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:577][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:578][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:581][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:582][144]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.35:588][144]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.23.35:588][144]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.23.35:588][144]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.23.35:589][144]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.23.35:597][144]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.23.35:597][144]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Realtek(R) Audio Codec with THX Spatial Audio)
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.23.35:597][144]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=25
+[2026.12.03-17.23.35:600][144]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=25
+[2026.12.03-17.23.35:602][144]LogInit: FAudioDevice initialized with ID 25.
+[2026.12.03-17.23.35:602][144]LogAudio: Display: Audio Device (ID: 25) registered with world 'Lvl_ThirdPerson'.
+[2026.12.03-17.23.35:603][144]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.03-17.23.35:603][144]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.35:605][144]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.03-17.23.35:611][144]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 60) at 2026.12.03-09.23.35
+[2026.12.03-17.23.35:611][144]LogWorld: Bringing up level for play took: 0.005289
+[2026.12.03-17.23.35:615][144]LogOnline: OSS: Created online subsystem instance for: :Context_46
+[2026.12.03-17.23.35:616][144]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.23.35:616][144]PIE: Server logged in
+[2026.12.03-17.23.35:618][144]PIE: Play in editor total start time 0.108 seconds.
+[2026.12.03-17.23.35:640][144]LogEditorModes: Warning: ITF Gizmos and Controls have been disabled. The "Physics Mode" Editor Mode requires the legacy systems.
+[2026.12.03-17.23.35:673][144]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.23.39:872][380]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.39:872][380]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.39:882][380]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.23.39:883][380]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.39:883][380]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.03-17.23.39:887][380]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.23.39:889][380]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.39:918][380]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.39:919][380]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 25
+[2026.12.03-17.23.39:919][380]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=25, StreamState=4
+[2026.12.03-17.23.39:927][380]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.23.39:933][380]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.12.03-17.23.39:996][381]LogPlayLevel: Display: Destroying online subsystem :Context_46
+[2026.12.03-17.23.41:408][460]Cmd: DELETE
+[2026.12.03-17.23.41:408][460]Cmd: ACTOR DELETE
+[2026.12.03-17.23.41:410][460]LogEditorActor: Deleted Actor: SkeletalMeshActor
+[2026.12.03-17.23.41:437][460]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.12.03-17.23.41:440][460]LogEditorActor: Deleted 1 Actors (0.032 secs)
+[2026.12.03-17.23.47:327][803]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple
+[2026.12.03-17.23.47:327][803]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple
+[2026.12.03-17.23.47:329][803]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_1
+[2026.12.03-17.23.47:330][803]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_1
+[2026.12.03-17.23.47:892][830]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.12.03-17.23.47:894][830]LogEditorActor: Deleted 0 Actors (0.027 secs)
+[2026.12.03-17.23.47:905][830]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple
+[2026.12.03-17.23.47:906][830]LogActorFactory: Actor Factory attempting to spawn SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple
+[2026.12.03-17.23.47:909][830]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_UAID_DC46284D2F50BA1A03_1327556333
+[2026.12.03-17.23.47:911][830]LogActorFactory: Actor Factory spawned SkeletalMesh /Game/Characters/Mannequins/Meshes/SKM_Quinn_Simple.SKM_Quinn_Simple as actor: SkeletalMeshActor /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson:PersistentLevel.SkeletalMeshActor_UAID_DC46284D2F50BA1A03_1327556333
+[2026.12.03-17.23.49:360][910]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.23.49:360][910]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.03-17.23.49:361][910]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 1.191 ms (total: 28.579 ms)
+[2026.12.03-17.23.49:361][910]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.23.49:361][910]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.23.49:361][910]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.49:377][910]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.23.49:380][910]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.482 ms (total: 23.098 ms)
+[2026.12.03-17.23.49:380][910]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018309s)
+[2026.12.03-17.23.49:380][910]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.018349s)
+[2026.12.03-17.23.49:405][910]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.03-17.23.49:407][910]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.03-17.23.49:409][910]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.23.49:409][910]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.23.49:409][910]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.23.49:409][910]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.23.49:412][910]LogWorldPartition: Display: WorldPartition initialize took 2.975 ms (total: 1.14 sec)
+[2026.12.03-17.23.49:412][910]LogPlayLevel: PIE: World Init took: (0.005233s)
+[2026.12.03-17.23.49:412][910]LogAudio: Display: Creating Audio Device:                 Id: 26, Scope: Unique, Realtime: True
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.23.49:412][910]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.23.49:412][910]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.23.49:412][910]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.23.49:412][910]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.23.49:412][910]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.23.49:412][910]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.23.49:427][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:428][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:432][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:433][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:436][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:437][910]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.23.49:442][910]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.23.49:442][910]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.23.49:442][910]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.23.49:443][910]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.23.49:451][910]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.23.49:451][910]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.23.49:451][910]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.23.49:451][910]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Realtek(R) Audio Codec with THX Spatial Audio)
+[2026.12.03-17.23.49:451][910]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.23.49:451][910]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.23.49:451][910]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.23.49:452][910]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=26
+[2026.12.03-17.23.49:455][910]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=26
+[2026.12.03-17.23.49:457][910]LogInit: FAudioDevice initialized with ID 26.
+[2026.12.03-17.23.49:457][910]LogAudio: Display: Audio Device (ID: 26) registered with world 'Lvl_ThirdPerson'.
+[2026.12.03-17.23.49:457][910]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.03-17.23.49:457][910]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.49:461][910]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.03-17.23.49:466][910]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 60) at 2026.12.03-09.23.49
+[2026.12.03-17.23.49:466][910]LogWorld: Bringing up level for play took: 0.005379
+[2026.12.03-17.23.49:469][910]LogOnline: OSS: Created online subsystem instance for: :Context_48
+[2026.12.03-17.23.49:469][910]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.23.49:470][910]PIE: Server logged in
+[2026.12.03-17.23.49:472][910]PIE: Play in editor total start time 0.112 seconds.
+[2026.12.03-17.23.49:528][910]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.23.51:245][  7]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.51:245][  7]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.23.51:246][  7]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.23.51:248][  7]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.51:248][  7]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.03-17.23.51:251][  7]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.23.51:253][  7]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.23.51:284][  7]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.23.51:284][  7]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.03-17.23.51:285][  7]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=26, StreamState=4
+[2026.12.03-17.23.51:293][  7]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.23.51:298][  7]LogUObjectHash: Compacting FUObjectHashTables data took   0.60ms
+[2026.12.03-17.23.51:366][  8]LogPlayLevel: Display: Destroying online subsystem :Context_48
+[2026.12.03-17.23.53:741][137]Cmd: TRANSACTION UNDO
+[2026.12.03-17.23.53:741][137]LogEditorTransaction: Undo Transform
+[2026.12.03-17.24.29:608][146]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-17.24.29:617][146]LogContentBundle: [Lvl_ThirdPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.24.29:617][146]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.12.03-17.24.29:618][146]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 1.303 ms (total: 29.882 ms)
+[2026.12.03-17.24.29:618][146]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.24.29:619][146]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.24.29:619][146]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.24.29:634][146]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.24.29:637][146]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.410 ms (total: 25.509 ms)
+[2026.12.03-17.24.29:637][146]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018165s)
+[2026.12.03-17.24.29:637][146]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson to /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson (0.018198s)
+[2026.12.03-17.24.29:665][146]LogUObjectHash: Compacting FUObjectHashTables data took   0.69ms
+[2026.12.03-17.24.29:669][146]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.12.03-17.24.29:670][146]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.24.29:670][146]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.24.29:670][146]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.24.29:670][146]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.24.29:673][146]LogWorldPartition: Display: WorldPartition initialize took 3.040 ms (total: 1.14 sec)
+[2026.12.03-17.24.29:673][146]LogPlayLevel: PIE: World Init took: (0.005161s)
+[2026.12.03-17.24.29:673][146]LogAudio: Display: Creating Audio Device:                 Id: 27, Scope: Unique, Realtime: True
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.24.29:673][146]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.24.29:673][146]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.24.29:673][146]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.24.29:673][146]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.24.29:673][146]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.24.29:673][146]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.24.29:688][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:690][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:694][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:695][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:698][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Headphones (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:699][146]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Realtek(R) Audio Codec with THX Spatial Audio)'
+[2026.12.03-17.24.29:704][146]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.24.29:704][146]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.24.29:704][146]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.24.29:705][146]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.24.29:713][146]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.24.29:713][146]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.24.29:713][146]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.24.29:713][146]LogAudioMixer: Display: Using Audio Hardware Device Headphones (Realtek(R) Audio Codec with THX Spatial Audio)
+[2026.12.03-17.24.29:713][146]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.24.29:713][146]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.24.29:713][146]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.24.29:714][146]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=27
+[2026.12.03-17.24.29:717][146]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=27
+[2026.12.03-17.24.29:719][146]LogInit: FAudioDevice initialized with ID 27.
+[2026.12.03-17.24.29:719][146]LogAudio: Display: Audio Device (ID: 27) registered with world 'Lvl_ThirdPerson'.
+[2026.12.03-17.24.29:719][146]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.03-17.24.29:719][146]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.24.29:723][146]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.03-17.24.29:728][146]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 60) at 2026.12.03-09.24.29
+[2026.12.03-17.24.29:728][146]LogWorld: Bringing up level for play took: 0.005277
+[2026.12.03-17.24.29:731][146]LogOnline: OSS: Created online subsystem instance for: :Context_49
+[2026.12.03-17.24.29:731][146]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.24.29:733][146]PIE: Server logged in
+[2026.12.03-17.24.29:736][146]PIE: Play in editor total start time 0.119 seconds.
+[2026.12.03-17.24.29:779][147]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.24.51:515][447]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.24.51:516][447]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.12.03-17.24.51:516][447]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.24.51:518][447]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.24.51:518][447]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.12.03-17.24.51:520][447]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.24.51:523][447]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.24.51:558][447]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.24.51:559][447]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.03-17.24.51:559][447]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=27, StreamState=4
+[2026.12.03-17.24.51:570][447]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.24.51:578][447]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.12.03-17.24.51:655][448]LogPlayLevel: Display: Destroying online subsystem :Context_49
+[2026.12.03-17.25.40:073][236]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.25.40:136][236]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.12.03-17.25.40:162][236]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.03-17.25.40:187][236]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.12.03-17.25.40:187][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/XE/RGSRJFSSZ02F23YMME9HAV
+[2026.12.03-17.25.40:196][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/XE/RGSRJFSSZ02F23YMME9HAV
+[2026.12.03-17.25.40:197][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/RGSRJFSSZ02F23YMME9HAV2CA2B68F452CDD2D44D128BE390DAF09.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/4/XE/RGSRJFSSZ02F23YMME9HAV.uasset'
+[2026.12.03-17.25.40:198][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1
+[2026.12.03-17.25.40:205][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1
+[2026.12.03-17.25.40:206][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/C3LMQUX5TIO8YVL7GBW6N13014235F4EB909019EFD67910F733018.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/U0/C3LMQUX5TIO8YVL7GBW6N1.uasset'
+[2026.12.03-17.25.40:207][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/EL/1Y1E4B19ERQS9GFOCNFH7C
+[2026.12.03-17.25.40:215][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/EL/1Y1E4B19ERQS9GFOCNFH7C
+[2026.12.03-17.25.40:215][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/1Y1E4B19ERQS9GFOCNFH7C3DA213184A9E73649A58B799D4104B5C.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/EL/1Y1E4B19ERQS9GFOCNFH7C.uasset'
+[2026.12.03-17.25.40:216][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/0K/NIKYXBMOWU695645NXV5TC
+[2026.12.03-17.25.40:222][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/0K/NIKYXBMOWU695645NXV5TC
+[2026.12.03-17.25.40:222][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/NIKYXBMOWU695645NXV5TC0C5B0971403EA6F42629259E45C898C4.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/0K/NIKYXBMOWU695645NXV5TC.uasset'
+[2026.12.03-17.25.40:224][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/JY/895N0VXOCDK06DW0B8TQEN
+[2026.12.03-17.25.40:231][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/JY/895N0VXOCDK06DW0B8TQEN
+[2026.12.03-17.25.40:231][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/895N0VXOCDK06DW0B8TQENBE7B42744A5014FD5D48D9ACBFC80D23.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/E/JY/895N0VXOCDK06DW0B8TQEN.uasset'
+[2026.12.03-17.25.40:232][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/HX/K15EYSSC2D7MRV0OPYBWLT
+[2026.12.03-17.25.40:238][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/HX/K15EYSSC2D7MRV0OPYBWLT
+[2026.12.03-17.25.40:239][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/K15EYSSC2D7MRV0OPYBWLTFCDB11DA4235015AB9BE479C7AA48268.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/3/HX/K15EYSSC2D7MRV0OPYBWLT.uasset'
+[2026.12.03-17.25.40:240][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/AF/TCAMD7R9XKM5T2DWBSF6D4
+[2026.12.03-17.25.40:246][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/AF/TCAMD7R9XKM5T2DWBSF6D4
+[2026.12.03-17.25.40:246][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/TCAMD7R9XKM5T2DWBSF6D4CE7F136C46A304354BDE089D04272CA2.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/7/AF/TCAMD7R9XKM5T2DWBSF6D4.uasset'
+[2026.12.03-17.25.40:247][236]LogFileHelpers: Saving Package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/3J/R1MZR7F5N6WPZZMFJQZ1G5
+[2026.12.03-17.25.40:253][236]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/3J/R1MZR7F5N6WPZZMFJQZ1G5
+[2026.12.03-17.25.40:253][236]LogSavePackage: Moving '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/R1MZR7F5N6WPZZMFJQZ1G59D4EDE1E472C1C6468F356898420F432.tmp' to '../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/B/3J/R1MZR7F5N6WPZZMFJQZ1G5.uasset'
+[2026.12.03-17.25.40:267][236]LogFileHelpers: InternalPromptForCheckoutAndSave took 193.478 ms (total: 4.42 sec)
+[2026.12.03-17.25.40:298][236]LogContentValidation: Enabled validators:
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.25.40:298][236]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.25.40:298][236]LogContentValidation: Display: Starting to validate 1 assets (8 associated objects such as actors)
+[2026.12.03-17.25.40:298][236]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.25.40:298][236]AssetCheck: /Game/ThirdPerson/Lvl_ThirdPerson Validating asset
+[2026.12.03-17.25.40:298][236]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.25.40:298][236]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.25.40:412][236]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/allis/Documents/Unity Projects/SMOKEJUMPER/Smokejumper/Saved/SourceControl/UncontrolledChangelists.json
