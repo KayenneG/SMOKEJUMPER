@@ -1,0 +1,88 @@
+[2984:14680:1210/073339.252:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[2984:39488:1210/073339.423:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[2984:14680:1210/073339.488:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[40804:37904:1210/073340.871:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-964551CB5DAC8F17B28237791DDB1B7E will be ignored
+[21324:1364:1210/073342.646:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21324:1364:1210/073342.675:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21324:1364:1210/073350.328:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[21324:1364:1210/073402.617:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[2984:22584:1210/073443.631:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[2984:14680:1210/073443.729:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[2984:14680:1210/073443.729:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[2984:14680:1210/073443.729:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[2984:14680:1210/073443.729:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
+[2984:14680:1210/073443.730:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[2984:14680:1210/073443.730:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[2984:14680:1210/073443.730:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[2984:14680:1210/073443.730:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
+[2984:14680:1210/073444.551:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[2984:14680:1210/073444.551:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[41768:5580:1210/073645.476:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
+
+[41768:23560:1210/073645.545:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
+
+[41768:26872:1210/073645.976:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[41768:23560:1210/073645.990:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[41768:26844:1210/073646.069:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[41768:4744:1210/073646.070:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+
+[15584:16280:1210/074435.293:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame A-22A6DC2CFAF743E0377CA6494F899991 will be ignored
+[2984:22584:1210/074505.050:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,9]
+[2984:14680:1210/074505.061:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,9]
+[2984:14680:1210/074505.062:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,9]
+[2984:14680:1210/074505.062:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,9]
+[2984:14680:1210/074505.062:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,9]
+[2984:14680:1210/074505.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,12]
+[2984:14680:1210/074505.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,12]
+[2984:14680:1210/074505.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,12]
+[2984:14680:1210/074505.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [16,12]
+[2984:14680:1210/074505.459:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[2984:14680:1210/074505.459:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[41768:23560:1210/074545.400:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[41768:28628:1210/074545.418:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+C:\fakepath(382,11-39): warning X4008: floating point division by zero
+
+[5032:21460:1210/080444.641:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 11-A5E3409F28615E379261064C3B7D6837 will be ignored
+[21324:1364:1210/080459.751:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 65
+[2984:22584:1210/080500.667:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,10]
+[2984:14680:1210/080500.678:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,10]
+[2984:14680:1210/080500.679:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,10]
+[2984:14680:1210/080500.679:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,10]
+[2984:14680:1210/080500.679:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,10]
+[2984:14680:1210/080500.680:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,13]
+[2984:14680:1210/080500.680:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,13]
+[2984:14680:1210/080500.680:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,13]
+[2984:14680:1210/080500.680:WARNING:browser_info.cc(345)] Returning a speculative frame for [19,13]
+[21324:1364:1210/080500.831:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 83
+[2984:14680:1210/080501.195:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[2984:14680:1210/080501.195:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[21324:1364:1210/084239.325:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 1
+[21324:1364:1210/084239.326:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 3
+[21324:1364:1210/084239.326:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 5
+[2656:10740:1210/090547.872:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 14-1AF8E170EBE650765717A4322DD8028F will be ignored
+[2984:22584:1210/090652.309:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,10]
+[2984:14680:1210/090652.422:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,10]
+[2984:14680:1210/090652.423:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,10]
+[2984:14680:1210/090652.423:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,10]
+[2984:14680:1210/090652.423:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,10]
+[2984:14680:1210/090652.424:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,13]
+[2984:14680:1210/090652.424:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,13]
+[2984:14680:1210/090652.424:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,13]
+[2984:14680:1210/090652.424:WARNING:browser_info.cc(345)] Returning a speculative frame for [22,13]
+[2984:14680:1210/090652.996:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[2984:14680:1210/090652.996:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
