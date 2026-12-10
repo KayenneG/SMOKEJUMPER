@@ -15288,3 +15288,6 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.10-17.11.21:318][326]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
 [2026.12.10-17.11.21:318][326]LogShaderCompilers: Display: Material Cache Hits: 29 (5%)
 [2026.12.10-17.11.21:318][326]LogShaderCompilers: Display: ================================================
+[2026.12.10-17.13.40:325][743]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6987.297852
+[2026.12.10-17.13.41:326][746]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-17.13.41:326][746]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6987.964844, Update Interval: 350.307922
